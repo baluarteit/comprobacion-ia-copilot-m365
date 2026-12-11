@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Comprobación gratuita IA y Copilot - Microsoft 365 - Contoso Ficticia S.L.</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 32px; color: #1f2933; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 17px; margin-top: 32px; color: #1F4E5F; }
+  .meta { color: #52606d; font-size: 13px; margin-bottom: 20px; }
+  .resumen { display: flex; gap: 12px; margin: 16px 0 16px; flex-wrap: wrap; }
+  .caja { border-radius: 8px; padding: 10px 16px; color: #fff; font-weight: 600; }
+  .comparacion { background: #f1f5f9; border-radius: 8px; padding: 10px 14px; margin-bottom: 16px; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th { background: #1F4E5F; color: #fff; text-align: left; padding: 8px; }
+  td { border-bottom: 1px solid #e4e7eb; padding: 8px; vertical-align: top; }
+  .estado { color: #fff; border-radius: 4px; padding: 2px 8px; white-space: nowrap; font-weight: 600; }
+  .aviso { margin-top: 24px; font-size: 12px; color: #52606d; border-left: 3px solid #E0A387; padding-left: 10px; }
+  code { background: #f1f5f9; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+</style>
+</head>
+<body>
+<h1>Comprobación gratuita IA y Copilot en Microsoft 365</h1>
+<div class="meta">Organización: Contoso Ficticia S.L. &middot; Tenant: contoso.es (0000-tenant) &middot; Fecha: 11/12/2026 13:56 &middot; Versión del script: 1.0.0</div>
+<div class="meta">Licencias detectadas: SPB (18), Microsoft_365_Copilot (8). Licencias de Copilot asignadas: 8.</div>
+<div class="resumen">
+  <div class="caja" style="background:#2E7D32">Cumple: 0</div>
+  <div class="caja" style="background:#E0A100">Parcial: 2</div>
+  <div class="caja" style="background:#C62828">No cumple: 3</div>
+  <div class="caja" style="background:#3A8C8C">Revisión manual: 0</div>
+  <div class="caja" style="background:#6B7280">Sin evaluar: 0</div>
+</div>
+
+<h2>Detalle de las comprobaciones</h2>
+<table>
+<thead><tr><th>#</th><th>Área</th><th>Comprobación y referencia</th><th>Estado</th><th>Evidencia</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr>
+  <td>IA-01</td>
+  <td>Documentos compartidos</td>
+  <td>Nivel de compartici&#243;n externa de SharePoint y OneDrive<br><code>RGPD art. 32</code></td>
+  <td><span class="estado" style="background:#C62828">No cumple</span></td>
+  
+  <td>Compartici&#243;n externa a nivel de organizaci&#243;n: cualquiera con el v&#237;nculo (enlaces an&#243;nimos).</td>
+  <td>Con enlaces &quot;Cualquiera&quot; un documento puede acabar fuera sin saber qui&#233;n lo ve. B&#225;jalo a &quot;Invitados nuevos y existentes&quot; en el centro de administraci&#243;n de SharePoint &gt; Directivas &gt; Uso compartido, o permite enlaces an&#243;nimos solo en sitios concretos y con caducidad.</td>
+</tr>
+<tr>
+  <td>IA-06</td>
+  <td>Documentos compartidos</td>
+  <td>Equipos de Teams y grupos de Microsoft 365 p&#250;blicos<br><code>RGPD art. 25</code></td>
+  <td><span class="estado" style="background:#E0A100">Parcial</span></td>
+  
+  <td>5 grupos o equipos, de los que 3 son p&#250;blicos. Proyecto Olivas 2024, Recursos Humanos, Todo Contoso. No se cuentan las comunidades &quot;All Company&quot; de Viva Engage (1), que son de toda la empresa por dise&#241;o: no publiques en ellas archivos internos.</td>
+  <td>Los archivos de un equipo p&#250;blico los puede abrir cualquier empleado, y Copilot los usa para responder a cualquiera. Haz privados los que tengan informaci&#243;n interna (contratos, n&#243;minas, clientes) y deja p&#250;blicos solo los de informaci&#243;n general.</td>
+</tr>
+<tr>
+  <td>IA-08</td>
+  <td>Invitados</td>
+  <td>Invitados sin actividad en 90 d&#237;as<br><code>RGPD art. 32</code></td>
+  <td><span class="estado" style="background:#E0A100">Parcial</span></td>
+  
+  <td>2 invitados; 1 no ha iniciado sesi&#243;n en 90 d&#237;as. x@gmail.com.</td>
+  <td>Un invitado con Copilot o con acceso a un equipo puede ver lo mismo que un empleado de ese equipo. Elimina los que ya no colaboran y revisa la lista cada trimestre.</td>
+</tr>
+<tr>
+  <td>IA-11</td>
+  <td>IA en la sombra</td>
+  <td>Apps de IA y de grabaci&#243;n de reuniones conectadas<br><code>AEPD dec&#225;logo IA</code></td>
+  <td><span class="estado" style="background:#C62828">No cumple</span></td>
+  
+  <td>2 apps de IA conectadas (Asistente de IA: 1; Grabaci&#243;n y transcripci&#243;n de reuniones: 1). ChatGPT (1 usuario), Otter.ai (2 usuarios).</td>
+  <td>Hay empleados que han conectado apps de IA a su correo o sus archivos sin autorizaci&#243;n (lo que la AEPD desaconseja). Decide cu&#225;les se aprueban, retira el resto y recoge la decisi&#243;n en la pol&#237;tica de uso de IA. Si hay grabadoras de reuniones, informa a los asistentes externos.</td>
+</tr>
+<tr>
+  <td>IA-12</td>
+  <td>IA en la sombra</td>
+  <td>Autorizaci&#243;n de apps reservada a los administradores<br><code>AEPD dec&#225;logo IA</code></td>
+  <td><span class="estado" style="background:#C62828">No cumple</span></td>
+  
+  <td>Directivas de consentimiento asignadas a los usuarios: ManagePermissionGrantsForSelf.microsoft-user-default-legacy.</td>
+  <td>Cualquier usuario puede dar a una app de IA acceso permanente a su correo y sus archivos. C&#225;mbialo en Entra &gt; Aplicaciones empresariales &gt; Consentimiento y permisos a &quot;No permitir el consentimiento del usuario&quot; y activa el flujo de solicitud de aprobaci&#243;n (Configuraci&#243;n de consentimiento del administrador).</td>
+</tr>
+</tbody>
+</table>
+<div class="aviso">
+Este informe revisa 5 aspectos de la configuración de Microsoft 365 relacionados con el uso de la IA:
+qué información podría mostrar Copilot a quien no debe, qué aplicaciones de IA tienen acceso a los datos de la empresa y
+cómo se protege y registra la información. Las referencias (RGPD, Reglamento de IA, decálogo de la AEPD) indican la
+obligación o recomendación con la que se relaciona cada punto; no es una auditoría ni un asesoramiento jurídico.
+El script solo lee la configuración y no ha modificado nada en el tenant. Las listas completas están en los archivos
+detalle-IA-XX.csv.
+</div>
+<div class="aviso" style="border-left-color:#1F4E5F">Generado con la comprobación gratuita de Baluarte IT (5 de 23 puntos). El kit completo <strong>IA y Copilot sin sustos</strong> revisa además los enlaces abiertos, el uso de Copilot, las etiquetas, la DLP y la retención, e incluye informe para la dirección, política de uso de IA, formación y guía: <a href="https://baluarteit.github.io/ia-copilot/">https://baluarteit.github.io/ia-copilot/</a></div>
+</body>
+</html>
